@@ -1,0 +1,279 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times, serif;
+}
+body{
+   background: black;
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   height: 100vh;
+   
+
+}
+
+header{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    padding: 20px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    background: black;
+}
+
+.logo{
+    font-size: 2rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+nav a{
+    margin-left: 30px;
+    color: white;
+    font-size: 1.2rem;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: pink;
+}
+
+nav {
+    display: flex;
+}
+
+#check {
+    display: none;
+}
+
+.menu {
+    display: none;
+}
+
+.container {
+    width: 85%;
+    margin: 120px auto 50px; 
+}
+
+.contact-box {
+    display: flex;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(255, 192, 203, 0.2);
+    background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+}
+
+.container-left {
+    flex-basis: 60%;
+    padding: 40px 50px;
+    background: #0d0d0d; /* dark instead of white */
+    color: white;
+}
+
+.container-left h3 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    background: linear-gradient(white, purple, pink);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.container-right {
+    flex-basis: 40%;
+    padding: 40px;
+    background: #1a1a1a;
+    color: white;
+}
+
+.container-right h3 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    color: pink;
+}
+
+h1{
+    margin-bottom: 10px;
+    text-align: center;
+    color: #fff;
+}
+
+.container p{
+    margin-bottom: 10px;
+    font-size: 20px;
+    text-align: center;
+    color: #fff;
+    
+}
+
+.container-left h3{
+    padding-bottom: 5px;
+}
+
+.input-row {
+    display: flex;
+    gap: 20px; 
+    margin-bottom: 20px;
+}
+
+.input-group {
+    flex: 1;
+}
+
+input {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid pink;
+    background: transparent;
+    color: white;
+    padding: 8px 0;
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+textarea {
+    width: 100%;
+    border: 1px solid pink;
+    background: transparent;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+label {
+    margin-bottom: 6px;
+    display: block;
+    color: pink;
+    font-size: 0.95rem;
+}
+
+.btn {
+    display: inline-block;
+    background: pink;
+    color: black;
+    height: 40px;
+    line-height: 40px;
+    padding: 0 25px;
+    border-radius: 25px;
+    margin-top: 20px;
+    margin-right: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btn:hover {
+    box-shadow: 0 0 15px pink;
+}
+
+.secondary-btn {
+    background: transparent;
+    color: pink;
+    border: 2px solid pink;
+}
+
+.secondary-btn:hover {
+    background: pink;
+    color: black;
+}
+
+.container-right table {
+    width: 100%;
+}
+
+.container-right td {
+    padding: 10px 0;
+    vertical-align: top;
+}
+
+.container-right td:first-child {
+    font-weight: bold;
+    color: pink;
+    width: 130px;
+}
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media (max-width: 995px) {
+
+    .container {
+        width: 95%;
+        margin: 100px auto 30px;
+    }
+
+     .menu {
+        display: block;   
+        font-size: 2rem;
+        color: white;
+        cursor: pointer;
+        z-index: 101;
+    }
+
+    .contact-box {
+        flex-direction: column; 
+    }
+
+    .container-left,
+    .container-right {
+        flex-basis: 100%;
+        padding: 25px;
+    }
+
+    .input-row {
+        flex-direction: column; 
+    }
+
+    .input-group {
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%; 
+        text-align: center;
+    }
+
+    .container-right table td {
+        display: block;
+        width: 100%;
+        padding: 5px 0;
+    }
+
+    .container-right td:first-child {
+        margin-top: 10px;
+    }
+
+    nav {
+    position: fixed;
+    top: 80px;
+    left: -100%;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.98);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; 
+    transition: 0.4s ease;
+    z-index: 100;
+}
+
+    #check:checked ~ nav {
+        left: 0;
+    }
+
+    nav a {
+        display: block;
+        font-size: 1.8rem;
+        margin: 1rem 0;
+        margin-left: 0;
+    }
+}
